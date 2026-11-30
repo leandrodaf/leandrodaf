@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/leandrodaf/"><img src="https://img.shields.io/badge/LinkedIn-leandrodaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:leandro.daf4@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://3dneweraai.com/"><img src="https://img.shields.io/badge/3D_New_Era_AI-Live-000000?style=for-the-badge&logo=rust&logoColor=white" alt="3D New Era AI"/></a>
+  <a href="https://github.com/sponsors/leandrodaf"><img src="https://img.shields.io/badge/Sponsor-GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor"/></a>
 </p>
 
 ---
@@ -86,3 +87,5 @@ leadership:   grow people, then multiply through them
 | 🟠 | **Aurum Software** | Founded and led the QA area · E2E, CI/CD and test culture |
 
 <p align="center"><i>8,500+ contributions in the last year. Always shipping. 🚢</i></p>
+
+<p align="center">💜 Like what I build? <a href="https://github.com/sponsors/leandrodaf"><b>Sponsor 3D New Era AI on GitHub</b></a>, from $1 a month.</p>
